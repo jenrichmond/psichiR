@@ -1,0 +1,558 @@
+---
+title: "2025_jan-april"
+output: html_document
+date: "2025-03-17"
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+Level 1 data processing
+Level 2 descriptive statistics
+Level 3 data visualisation
+Level 4 inferential statistics
+
+Data for this contest is from ...
+
+You can find the data for this study [here](...).
+
+## load packages
+
+```{r message=FALSE, warning=FALSE}
+library(tidyverse)
+library(here)
+library(janitor)
+
+```
+
+
+## read in the data
+
+```{r}
+
+
+
+```
+
+#  Jan 2025
+
+## Level 1: 
+
+
+January is National Cheese Lover’s Day
+
+Level 1. Remove any rows where ‘company,’ ‘product_name,’ and/or ‘rating’ are blank.
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+Level 2. Make one table that shows the counts of each category within ‘rating,’ and then make a second table showing counts for each ‘country.’ 
+
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+Level 3. First, make a table showing how many of each medal type (rating) each cheese (Category_Corrected). Which cheese has the most “Super Golds?” Next, modify the table and indicate which country produced the most “Super Gold” cheeses. 
+```{r}
+
+
+```
+
+## Level 4: 
+Level 4. Generate a map that shows which countries have won super gold medals.
+ 
+
+```{r}
+
+
+
+```
+
+
+
+#  Feb 2025 lee Outten
+
+## Level 1: 
+
+Level 1: Remove participants outside of the United States AND participants who are not identified as "white" (white participants are coded as "1" for the variable "Race").
+
+
+
+
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+Level 2: For the remaining participants, calculate the percentage of participants who fell into each income category (1 through 5).
+
+
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+
+ Level 3: Create a graph (such as a bar graph) that displays the M and SD for "General Support for Affirmative Action" (variable = "AA") across income groups.
+
+
+```{r}
+
+
+```
+
+## Level 4: 
+
+Level 4: Test whether "General Support for Affirmative Action" (variable = "AA") differs across income group.
+
+
+
+
+#  Mar 2025 Lee Outten
+
+## Level 1: 
+
+
+Level 1: Sort the data by GPA from low to high.
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+Level 2: Produce the means and standard deviations for the following variables:
+
+GPA
+
+Male_score (recognition for male psychologists like Sigmund Freud; higher scores = more recognition)
+
+Female_score (recognition for psychologist women)
+
+POC_score (recognition for psychologists of color)
+
+White_score (recognition for white psychologists)
+
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+
+Level 3: Create a graph to compare the mean scores for recognition of women and for recognition of men.
+
+
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+
+Level 4: Run an independent-samples t-test comparing the mean recognition of women (Female_score) variable across male and female participants (Gender).
+
+Level 4 Bonus: Run an independent-samples t-test comparing the mean recognition of women (Female_score) variable between people who have completed a history of psychology course and people who have not taken a history of psychology course (Taken_history).
+```{r}
+
+
+
+```
+
+
+
+#  Apr 2025 books data
+
+## Level 1: 
+
+Let’s examine the average rating column for normality and outliers. Create a histogram, boxplot, and Q-Q plot. Please paste your graphs into the code/output you provide. Finally, run a Shapiro-Wilks test. Is the data normally distributed? Are there any outliers?
+
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+Taking into consideration both average rating AND the number of ratings a book has received, what are the top five most popular books?
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+Is there any relationship between when a book was published and its average ratings?
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+
+Pick your favorite author (or any author of your choosing) in the dataset and plot the relationship between the number of ratings they receive (column J) and the average ratings for their book (column D). What kind of relationship do you see, if any?
+
+```{r}
+
+
+
+```
+
+
+
+
+
+
+
+```{r}
+
+
+
+```
+
+
+#  May 2025 APS tiny tasks
+
+## Level 1: 
+
+Remove participants who are missing ‘Age’
+
+Remove participants who are missing ‘Gender’
+
+Remove participants missing ‘Age’ and ‘Gender’ in one step, insteadof two.
+
+Create the following variable ‘FACEenmesh’ which measures the extent to which a family is enmeshed, by summing the following items: FACES4, FACES10, FACES16,  FACES22, FACES28, FACES34, FACES40
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+Identify participants with values considered outliers for ‘FACEenmesh’. 
+
+Test your skills: Visualize outlier values for ‘FACEenmesh’. 
+
+Remove participants with values considered outliers on ‘FACEenmesh’
+
+Find the mean of ‘FACEenmesh’
+
+Find the standard deviation of ‘FACEenmesh’
+
+Find the median of ‘FACEenmesh’
+
+Find the range of ‘FACEenmesh’
+
+Test your skills: Find the mean, standard deviation, median, and range of FACEenmesh in one step.
+
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+Is there a statistically significant correlation between the number of siblings someone has and their enmeshment score?
+
+Is there a statistically significant difference in enmeshment between people who have siblings and those who do not? 
+
+*Note, you may need to create a new variable to test thisLevel 4: 
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+
+Graph the relationship between the number of siblings someone has and their enmeshment scoreTest your skills: Visualize the difference in enmeshment between people who have siblings and those who do not. 
+
+```{r}
+
+
+
+```
+
+
+
+
+
+
+
+```{r}
+
+
+
+```
+
+
+#  July 2025 music/mental health
+
+## Level 1: 
+
+Remove participants who are missing ‘Age’ and ‘BPM’ 
+
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+ Identify participants with values considered outliers for ‘BPM’. 
+Test your skills: Visualize outlier values for ‘BPM’. 
+Is BPM skewed? If so, how? 
+Identify participants with values considered outliers for ‘hourslistened’ 
+Remove participants with values considered outliers on ‘BPM’ and ‘hourslistened’
+
+Find the mean, standard deviation, median, and range of ‘hourslistened’
+Test your skills: Find the mean, standard deviation, median, and range of ‘hourslistened’ in one step.
+
+
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+Is there a statistically significant correlation between the number of hours someone listened to EDM and their depression score?
+Is there a significant relationship between the frequency of listening to metal music and the mental health effects of listening to music? 
+Test your skills: Is there a statistically significant difference in anxiety scores between people who listen to Jazz ‘very frequently’ and ‘never?’ 
+Test your skills: Is there a statistically significant difference in Insomnia scores between people whose favorite genre is “pop” and people whose favorite genre is “rap?”
+
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+
+Graph the relationship between the number of hours someone listens to music and their OCD score
+
+
+```{r}
+
+
+
+```
+
+#  Sept 2025 videogame sales
+
+## Level 1: 
+
+Remove rows that are missing a value for ‘critic_score’
+Re-format the release_date and last_update columns to only contain the year
+
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+
+Create a table that shows the average critic ratings (‘critic_score’) and total sales (‘total_sales’) for each genre (‘genre’)
+
+Create a table that shows the average total sales (‘total_sales’) for each developer (‘developer’)
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+What is each developer’s (‘developer’) most sold game in North America (‘na_sales’)?
+What was the most highly sold game of 2018?
+Is there a relationship between public perception (‘critic_score’) and the number of video games sold (‘total_sales’)?
+Level 4: Visualization
+
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+
+Graph the relationship between public perception (‘critic_score’) and the number of video games sold (‘total_sales’)
+Graph the total number of video games sold by EA Sports (‘publisher’) over time
+
+```{r}
+
+
+
+```
+#  Oct 2025 horror movies
+
+repo doesn't include challenge prompts
+
+## Level 1: 
+
+
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+
+
+```{r}
+
+
+
+```
+# Nov 2025 chocolate text analysis
+
+## Level 1: 
+
+Before diving into text analysis, you’ll need to set up your R environment properly. Install and load the following packages:
+
+• tm (text mining) – Core text mining functions
+• tidytext – Text mining using tidy data principles
+• stringr – String manipulation operations
+• wordcloud – Word cloud visualizations
+• sentiment – Sentiment analysis capabilities
+
+Raw text data often requires cleaning and preparation before analysis. So that we can standardize text case for consistent analysis, please convert all text in the ‘most_memorable_characteristics’ column to lowercase.
+
+
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+
+Visual exploration of text data helps identify patterns and trends. Create an informative word cloud of the ‘most_memorable_characteristics’ column.
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+What are the most used words (‘most_memorable_characteristics’ column) to describe the highest rated (‘rating’) chocolate?
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+Use term frequency analysis to reveal what words are most used in the ‘‘most_memorable_characteristics’ column. Create a bar graph based on these results.
+
+```{r}
+
+
+
+```
+
+
+
+```{r}
+
+
+
+```
+
+
+# Dec 2025 Dn December
+
+## Level 1: 
+
+
+Remove rows where there are missing values for speed or charisma
+
+Identify the rows that have values for dexterity and constitution that are considered outliers
+
+
+```{r}
+
+
+```
+ 
+
+## Level 2: 
+Create a descriptive statistics table that shows the average, SD, min, median, and max values for height, weight, speed, strength, dexterity, constitution, intelligence, wisdom, and charisma by race
+
+```{r}
+
+```
+ 
+
+## Level 3: 
+
+Create a visualization that compares the average charisma and intelligence values for elfs, half.elfs, and gnomes
+ 
+```{r}
+
+
+```
+
+## Level 4: 
+
+If you wanted a character with high wisdom, which of the following would be your best choice and why: humans, dragonborns, or elfs?
+
+```{r}
+
+
+
+```
+
+
+
+```{r}
+
+
+
+```
